@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+guts-weenie-rule-strong-equilibrium,min alpha(3^(-1/(n-1)), t2..tn) for n=6,-0.01117746316521,>= 0 (conjectured),2026-12-19T09:29:18Z,object/counterexample.json,9c399b8c69f70410f3eee613d176ce5db9cce447274e0863e33dfd48016f3f5e

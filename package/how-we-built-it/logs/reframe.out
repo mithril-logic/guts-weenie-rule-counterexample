@@ -1,0 +1,8 @@
+Calibration vs Appendix B.1 (1000 random points each):
+  n=2 max abs error: 6.106e-16
+  n=3 max abs error: 7.772e-16
+  n=2 symmetric equilibrium alpha(a,...,a) = -2.220e-16
+  n=3 symmetric equilibrium alpha(a,...,a) = +8.327e-17
+  n=4 symmetric equilibrium alpha(a,...,a) = +2.220e-16
+  n=5 symmetric equilibrium alpha(a,...,a) = -2.776e-16
+  n=6 symmetric equilibrium alpha(a,...,a) = +2.776e-16

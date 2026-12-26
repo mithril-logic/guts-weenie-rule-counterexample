@@ -1,0 +1,26 @@
+{
+  "target_id": "guts-weenie-rule-strong-equilibrium",
+  "n": 6,
+  "distinguished_threshold": {
+    "symbol": "a",
+    "defining_polynomial": "3*a^5 - 1 = 0",
+    "isolating_interval": [
+      "8027/10000",
+      "2007/2500"
+    ],
+    "approximate_value": "0.8027415617602306"
+  },
+  "opponent_thresholds": [
+    "0",
+    "12/13",
+    "12/13",
+    "12/13",
+    "12/13"
+  ],
+  "exact_polynomial_for_0_v_v_v_v": "5*a - 4*v + 4*v^6 - 6*a^2*v^4",
+  "exact_rational_enclosure_at_v_12_over_13": {
+    "lower_bound": "-355795791521/30167556250000",
+    "upper_bound": "-79903357869/7541889062500",
+    "approximate_value": "-0.01117746316521"
+  }
+}
